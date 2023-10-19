@@ -24,6 +24,7 @@ We aim to use Float64 and Float32 precision in CliMA's ESM. Here is a summary of
 
 ### ClimaTimeSteppers.jl
 - ClimaTimeSteppers.jl always stores time as a `Float64` because `Float32` does not have enough bits to accurately track time without roundoff error. `integrator.t` gets converted somewhere to Float64 during `step!`/`solve`.
+- Eventually, we may track time using a data type more complicated than Float, to avoid these accuracy issues for long simulations. This may be a `DateTime` type, which would require us to specify the date that our simulation starts on (which is already required when reading in temporally-varying maps of data). However, this approach hasn't been decided on yet.
 
 ### `eps()` in Julia
 ```

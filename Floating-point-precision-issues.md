@@ -1,8 +1,10 @@
 We aim to use Float64 and Float32 precision in CliMA's ESM. Here is a summary of some challenges / things to be aware of: 
 
 ### Float Types
-- Float32 (single precision): a [32-bit float](http://en.wikipedia.org/wiki/Single_precision_floating-point_format) can represent up to 7 decimal numbers (log10(2^24))
-- Float64 (double precision): precision around 16 decimal numbers (log10(2^53))
+- Float32 (single precision): a signed Float32 can represent a maximum value of 2^31 − 1 = 2.14748365 * 10^9
+  - see [Wikipedia](http://en.wikipedia.org/wiki/Single_precision_floating-point_format) for more information
+- Float64 (double precision): a signed Float64 can represent a maximum value of 2^63 - 1 = 9.22337204 * 10^18
+  - see [Wikipedia](https://en.wikipedia.org/wiki/Double-precision_floating-point_format) for more information
 
 ### Do's and don't's of floating point compatibility
 - **DON'T retrieve FT from `eltype(t)`**

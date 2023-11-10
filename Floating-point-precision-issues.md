@@ -24,6 +24,14 @@ We aim to use Float64 and Float32 precision in CliMA's ESM. Here is a summary of
 - **DO define `t` as either FT or Float64**
   - in ClimaTimeSteppers, all time-related values (t_start, t_end, dt, etc) get converted to Float64, so it doesn't matter what type we define these values to be
   - it may be more clear that t is not reliably of type FT if we instead consistently define these as Float64, but I think this is a convention we should discuss
+- **DO write tests for Float32 and Float64**
+  - a test should loop over both float types if it tests any of the following:
+    - RHS functions
+    - update aux functions
+    - parameterizations
+    - anything appearing in the RHS
+    - types of constructed objects
+    - calculations
 
 ### ClimaTimeSteppers.jl
 - ClimaTimeSteppers.jl always stores time as a `Float64` because `Float32` does not have enough bits to accurately track time without roundoff error. `integrator.t` gets converted somewhere to Float64 during `step!`/`solve`.

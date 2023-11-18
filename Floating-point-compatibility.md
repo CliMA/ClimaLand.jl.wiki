@@ -1,4 +1,4 @@
-We aim to use Float64 and Float32 precision in CliMA's ESM. Here is a summary of some challenges / things to be aware of: 
+We aim to use both Float64 and Float32 precision in CliMA's ESM. Here is a summary of some challenges / things to be aware of: 
 
 ### Float Types
 - Float32 (single precision): a signed Float32 can represent a maximum value of 2^31 − 1 = 2.14748365 * 10^9

@@ -26,4 +26,4 @@ result = func2.(A; b = B)
 
 ### Do make `isbits` structs
 
-When you define a new struct, check that `isbits(A)` is `true`, where `A` is a typical instance of your struct.
+When you define a new struct that doesn't contain `ClimaCore` objects, check that `isbits(A)` is `true`, where `A` is a typical instance of your struct.

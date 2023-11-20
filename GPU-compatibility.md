@@ -1,0 +1,22 @@
+Do not:
+
+- Use `Ref` in broadcasted expressions. If you are using `Ref` to pass a constant to all the broadcasted calls, use a keyword argument instead.
+
+Instead of:
+```julia
+func1(a, b) = a * b
+
+A = [1, 2, 3]
+B = 2
+
+result = func1.(A, Ref(B))
+```
+
+```julia
+func2(a; b) = a * b
+
+A = [1, 2, 3]
+B = 2
+
+result = func2.(A; b = B)
+```

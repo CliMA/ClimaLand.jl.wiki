@@ -25,6 +25,10 @@ result = func2.(A; b = B)
 
 ### Do *not* use abstract types in structs.
 
+### Do *not* use `Function` is struct definition
+
+Use `F <: Function` instead.
+
 
 ### Define `isbits` structs
 

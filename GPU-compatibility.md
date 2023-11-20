@@ -24,6 +24,8 @@ result = func2.(A; b = B)
 ### Do *not* use `Symbol`s in broadcasted expressions
 
 
-### Do make `isbits` structs
+### Define `isbits` structs
 
 When you define a new struct that doesn't contain `ClimaCore` objects, check that `isbits(A)` is `true`, where `A` is a typical instance of your struct.
+
+### Use `SVector`s or `Tuple`s instead of `Vector`s

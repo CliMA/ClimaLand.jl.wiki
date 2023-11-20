@@ -22,3 +22,8 @@ result = func2.(A; b = B)
 ```
 
 ### Do *not* use `Symbol`s in broadcasted expressions
+
+
+### Do make `isbits` structs
+
+When you define a new struct, check that `isbits(A)` is `true`, where `A` is a typical instance of your struct.

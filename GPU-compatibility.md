@@ -1,6 +1,6 @@
-Do not:
+### Do *not* use `Ref` in broadcasted expressions
 
-- Use `Ref` in broadcasted expressions. If you are using `Ref` to pass a constant to all the broadcasted calls, use a keyword argument instead.
+If you are using `Ref` to pass a constant to all the broadcasted calls, use a keyword argument instead.
 
 Instead of:
 ```julia
@@ -20,3 +20,5 @@ B = 2
 
 result = func2.(A; b = B)
 ```
+
+### Do *not* use `Symbol`s in broadcasted expressions

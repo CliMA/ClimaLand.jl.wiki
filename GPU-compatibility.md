@@ -23,6 +23,8 @@ result = func2.(A; b = B)
 
 ### Do *not* use `Symbol`s in broadcasted expressions
 
+### Do *not* use abstract types in structs.
+
 
 ### Define `isbits` structs
 

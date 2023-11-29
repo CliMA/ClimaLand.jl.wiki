@@ -35,3 +35,5 @@ Use `F <: Function` instead.
 When you define a new struct that doesn't contain `ClimaCore` objects, check that `isbits(A)` is `true`, where `A` is a typical instance of your struct.
 
 ### Use `SVector`s or `Tuple`s instead of `Vector`s
+
+### Obtain `FT` from state or parameters
